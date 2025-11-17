@@ -1,0 +1,6 @@
+endpoint,request_count,unique_visitors
+/,410,20
+/login,401,20
+/products,398,20
+/checkout,398,20
+/cart,393,20

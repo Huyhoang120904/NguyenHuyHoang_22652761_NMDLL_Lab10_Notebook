@@ -1,0 +1,1001 @@
+student_id,name,course,score,performance_category,grade,pass_fail
+1,Minh1,Physics,47,Needs Improvement,F,FAIL
+2,Hoa2,Chemistry,65,Average,D,PASS
+3,Hoa3,Chemistry,78,Good,C,PASS
+4,Oanh4,English,71,Good,C,PASS
+5,Hoa5,Math,99,Excellent,A,PASS
+6,Binh6,Chemistry,44,Needs Improvement,F,FAIL
+7,Binh7,Chemistry,69,Average,D,PASS
+8,Binh8,Math,83,Very Good,B,PASS
+9,Hoa9,English,85,Very Good,B,PASS
+10,Hoa10,Math,50,Below Average,F,FAIL
+11,Minh11,English,92,Excellent,A,PASS
+12,Chi12,Math,91,Excellent,A,PASS
+13,Hoa13,Chemistry,64,Average,D,PASS
+14,An14,English,42,Needs Improvement,F,FAIL
+15,Oanh15,CS,88,Very Good,B,PASS
+16,Oanh16,Physics,100,Excellent,A,PASS
+17,Nam17,English,65,Average,D,PASS
+18,Binh18,Math,80,Very Good,B,PASS
+19,Chi19,Physics,83,Very Good,B,PASS
+20,Dung20,Math,78,Good,C,PASS
+21,An21,CS,59,Below Average,F,FAIL
+22,An22,English,59,Below Average,F,FAIL
+23,An23,English,41,Needs Improvement,F,FAIL
+24,An24,English,55,Below Average,F,FAIL
+25,Minh25,CS,56,Below Average,F,FAIL
+26,Chi26,Chemistry,65,Average,D,PASS
+27,Chi27,CS,98,Excellent,A,PASS
+28,Minh28,Math,62,Average,D,PASS
+29,Lan29,Math,86,Very Good,B,PASS
+30,Lan30,CS,47,Needs Improvement,F,FAIL
+31,Chi31,Chemistry,66,Average,D,PASS
+32,Khanh32,CS,72,Good,C,PASS
+33,Dung33,CS,46,Needs Improvement,F,FAIL
+34,Chi34,Chemistry,74,Good,C,PASS
+35,Oanh35,Physics,89,Very Good,B,PASS
+36,Lan36,English,60,Average,D,PASS
+37,Dung37,Chemistry,54,Below Average,F,FAIL
+38,An38,English,97,Excellent,A,PASS
+39,Nam39,Math,51,Below Average,F,FAIL
+40,Minh40,Math,75,Good,C,PASS
+41,Nam41,CS,70,Good,C,PASS
+42,Lan42,Math,52,Below Average,F,FAIL
+43,Lan43,Physics,65,Average,D,PASS
+44,Hoa44,Chemistry,62,Average,D,PASS
+45,Hoa45,Math,48,Needs Improvement,F,FAIL
+46,Chi46,CS,83,Very Good,B,PASS
+47,Minh47,CS,83,Very Good,B,PASS
+48,Oanh48,Math,47,Needs Improvement,F,FAIL
+49,Lan49,English,46,Needs Improvement,F,FAIL
+50,Nam50,CS,53,Below Average,F,FAIL
+51,Oanh51,English,42,Needs Improvement,F,FAIL
+52,Chi52,CS,81,Very Good,B,PASS
+53,An53,English,66,Average,D,PASS
+54,Khanh54,Physics,73,Good,C,PASS
+55,Dung55,English,81,Very Good,B,PASS
+56,An56,Math,61,Average,D,PASS
+57,Binh57,CS,85,Very Good,B,PASS
+58,An58,English,88,Very Good,B,PASS
+59,Dung59,Chemistry,49,Needs Improvement,F,FAIL
+60,Hoa60,English,43,Needs Improvement,F,FAIL
+61,Binh61,English,82,Very Good,B,PASS
+62,An62,English,88,Very Good,B,PASS
+63,An63,CS,66,Average,D,PASS
+64,Chi64,Math,48,Needs Improvement,F,FAIL
+65,Lan65,CS,95,Excellent,A,PASS
+66,Lan66,Chemistry,53,Below Average,F,FAIL
+67,Hoa67,English,78,Good,C,PASS
+68,Dung68,Math,67,Average,D,PASS
+69,Oanh69,CS,74,Good,C,PASS
+70,Khanh70,Math,58,Below Average,F,FAIL
+71,An71,CS,58,Below Average,F,FAIL
+72,Khanh72,Chemistry,49,Needs Improvement,F,FAIL
+73,Chi73,Chemistry,95,Excellent,A,PASS
+74,An74,Chemistry,85,Very Good,B,PASS
+75,Lan75,English,100,Excellent,A,PASS
+76,Dung76,Chemistry,89,Very Good,B,PASS
+77,Binh77,English,52,Below Average,F,FAIL
+78,Nam78,Math,64,Average,D,PASS
+79,Chi79,Chemistry,97,Excellent,A,PASS
+80,Dung80,CS,66,Average,D,PASS
+81,Hoa81,Math,87,Very Good,B,PASS
+82,Hoa82,Chemistry,67,Average,D,PASS
+83,Hoa83,English,87,Very Good,B,PASS
+84,Khanh84,CS,85,Very Good,B,PASS
+85,Dung85,CS,83,Very Good,B,PASS
+86,Nam86,CS,72,Good,C,PASS
+87,An87,Chemistry,46,Needs Improvement,F,FAIL
+88,Binh88,Physics,77,Good,C,PASS
+89,Binh89,English,77,Good,C,PASS
+90,Nam90,Math,43,Needs Improvement,F,FAIL
+91,Nam91,Chemistry,59,Below Average,F,FAIL
+92,Lan92,Physics,63,Average,D,PASS
+93,Dung93,Chemistry,83,Very Good,B,PASS
+94,Minh94,English,72,Good,C,PASS
+95,Hoa95,Chemistry,67,Average,D,PASS
+96,Minh96,Math,91,Excellent,A,PASS
+97,Oanh97,Chemistry,61,Average,D,PASS
+98,Oanh98,Math,74,Good,C,PASS
+99,Chi99,Chemistry,55,Below Average,F,FAIL
+100,Dung100,Physics,47,Needs Improvement,F,FAIL
+101,Minh101,Physics,91,Excellent,A,PASS
+102,Oanh102,English,97,Excellent,A,PASS
+103,Oanh103,Physics,79,Good,C,PASS
+104,Oanh104,Chemistry,62,Average,D,PASS
+105,Nam105,CS,71,Good,C,PASS
+106,Binh106,Chemistry,63,Average,D,PASS
+107,Oanh107,Chemistry,43,Needs Improvement,F,FAIL
+108,Lan108,English,49,Needs Improvement,F,FAIL
+109,Minh109,Chemistry,47,Needs Improvement,F,FAIL
+110,Lan110,Math,61,Average,D,PASS
+111,Hoa111,English,92,Excellent,A,PASS
+112,Minh112,CS,49,Needs Improvement,F,FAIL
+113,Minh113,Physics,97,Excellent,A,PASS
+114,Dung114,Physics,49,Needs Improvement,F,FAIL
+115,Khanh115,Math,61,Average,D,PASS
+116,Nam116,CS,56,Below Average,F,FAIL
+117,An117,Physics,69,Average,D,PASS
+118,Chi118,CS,84,Very Good,B,PASS
+119,Binh119,English,82,Very Good,B,PASS
+120,Minh120,Math,96,Excellent,A,PASS
+121,Chi121,English,65,Average,D,PASS
+122,Oanh122,Math,76,Good,C,PASS
+123,Hoa123,Physics,60,Average,D,PASS
+124,Minh124,CS,71,Good,C,PASS
+125,Lan125,English,92,Excellent,A,PASS
+126,Nam126,Chemistry,71,Good,C,PASS
+127,Hoa127,CS,47,Needs Improvement,F,FAIL
+128,Chi128,English,75,Good,C,PASS
+129,Oanh129,CS,78,Good,C,PASS
+130,Chi130,Chemistry,91,Excellent,A,PASS
+131,Chi131,Math,96,Excellent,A,PASS
+132,Lan132,Math,81,Very Good,B,PASS
+133,Khanh133,English,98,Excellent,A,PASS
+134,Minh134,Math,58,Below Average,F,FAIL
+135,Khanh135,Physics,91,Excellent,A,PASS
+136,Khanh136,Physics,43,Needs Improvement,F,FAIL
+137,Hoa137,CS,59,Below Average,F,FAIL
+138,Dung138,Math,51,Below Average,F,FAIL
+139,Lan139,CS,85,Very Good,B,PASS
+140,Lan140,Physics,92,Excellent,A,PASS
+141,Binh141,Physics,62,Average,D,PASS
+142,An142,English,44,Needs Improvement,F,FAIL
+143,Oanh143,Physics,91,Excellent,A,PASS
+144,An144,Math,66,Average,D,PASS
+145,Chi145,Math,41,Needs Improvement,F,FAIL
+146,Khanh146,CS,46,Needs Improvement,F,FAIL
+147,Chi147,English,59,Below Average,F,FAIL
+148,Minh148,English,46,Needs Improvement,F,FAIL
+149,Khanh149,CS,75,Good,C,PASS
+150,Oanh150,Math,68,Average,D,PASS
+151,An151,Math,70,Good,C,PASS
+152,Dung152,English,62,Average,D,PASS
+153,An153,Math,85,Very Good,B,PASS
+154,Hoa154,Math,68,Average,D,PASS
+155,Dung155,CS,58,Below Average,F,FAIL
+156,Khanh156,Math,44,Needs Improvement,F,FAIL
+157,Oanh157,Chemistry,92,Excellent,A,PASS
+158,An158,English,51,Below Average,F,FAIL
+159,Khanh159,CS,59,Below Average,F,FAIL
+160,Hoa160,CS,79,Good,C,PASS
+161,Binh161,Physics,51,Below Average,F,FAIL
+162,Dung162,CS,41,Needs Improvement,F,FAIL
+163,Lan163,Physics,93,Excellent,A,PASS
+164,Dung164,CS,85,Very Good,B,PASS
+165,Lan165,English,66,Average,D,PASS
+166,Minh166,Chemistry,84,Very Good,B,PASS
+167,Oanh167,CS,69,Average,D,PASS
+168,Khanh168,CS,55,Below Average,F,FAIL
+169,Hoa169,CS,67,Average,D,PASS
+170,Nam170,CS,60,Average,D,PASS
+171,Nam171,CS,100,Excellent,A,PASS
+172,Nam172,Math,47,Needs Improvement,F,FAIL
+173,Dung173,Physics,40,Needs Improvement,F,FAIL
+174,Nam174,Math,69,Average,D,PASS
+175,Chi175,Chemistry,64,Average,D,PASS
+176,Minh176,Math,85,Very Good,B,PASS
+177,Lan177,Physics,94,Excellent,A,PASS
+178,An178,CS,65,Average,D,PASS
+179,Nam179,English,84,Very Good,B,PASS
+180,Hoa180,Chemistry,40,Needs Improvement,F,FAIL
+181,Chi181,Math,80,Very Good,B,PASS
+182,Chi182,CS,90,Excellent,A,PASS
+183,Chi183,Chemistry,99,Excellent,A,PASS
+184,Binh184,Chemistry,94,Excellent,A,PASS
+185,An185,Chemistry,99,Excellent,A,PASS
+186,Chi186,Math,86,Very Good,B,PASS
+187,An187,English,43,Needs Improvement,F,FAIL
+188,An188,CS,57,Below Average,F,FAIL
+189,Nam189,CS,62,Average,D,PASS
+190,Hoa190,Math,92,Excellent,A,PASS
+191,Lan191,English,84,Very Good,B,PASS
+192,Lan192,CS,55,Below Average,F,FAIL
+193,Oanh193,Math,70,Good,C,PASS
+194,Oanh194,English,80,Very Good,B,PASS
+195,Khanh195,CS,48,Needs Improvement,F,FAIL
+196,Oanh196,Math,57,Below Average,F,FAIL
+197,Lan197,English,99,Excellent,A,PASS
+198,Khanh198,Physics,63,Average,D,PASS
+199,Binh199,Physics,90,Excellent,A,PASS
+200,Khanh200,CS,70,Good,C,PASS
+201,Minh201,Physics,77,Good,C,PASS
+202,Binh202,Math,73,Good,C,PASS
+203,Hoa203,Physics,77,Good,C,PASS
+204,An204,CS,99,Excellent,A,PASS
+205,Lan205,Chemistry,60,Average,D,PASS
+206,Khanh206,CS,88,Very Good,B,PASS
+207,Binh207,English,53,Below Average,F,FAIL
+208,Binh208,CS,90,Excellent,A,PASS
+209,Minh209,CS,98,Excellent,A,PASS
+210,Hoa210,Physics,44,Needs Improvement,F,FAIL
+211,Binh211,Physics,44,Needs Improvement,F,FAIL
+212,Oanh212,Chemistry,82,Very Good,B,PASS
+213,Minh213,CS,85,Very Good,B,PASS
+214,Nam214,CS,42,Needs Improvement,F,FAIL
+215,Chi215,CS,97,Excellent,A,PASS
+216,Oanh216,Chemistry,47,Needs Improvement,F,FAIL
+217,Lan217,English,67,Average,D,PASS
+218,Binh218,Chemistry,41,Needs Improvement,F,FAIL
+219,Chi219,Math,89,Very Good,B,PASS
+220,Khanh220,Math,95,Excellent,A,PASS
+221,Binh221,English,83,Very Good,B,PASS
+222,Lan222,CS,70,Good,C,PASS
+223,Hoa223,Math,41,Needs Improvement,F,FAIL
+224,Khanh224,Chemistry,49,Needs Improvement,F,FAIL
+225,Nam225,CS,58,Below Average,F,FAIL
+226,Minh226,Math,41,Needs Improvement,F,FAIL
+227,Minh227,Chemistry,40,Needs Improvement,F,FAIL
+228,Khanh228,Chemistry,42,Needs Improvement,F,FAIL
+229,Binh229,Chemistry,72,Good,C,PASS
+230,Minh230,Math,73,Good,C,PASS
+231,An231,Physics,92,Excellent,A,PASS
+232,Minh232,Physics,79,Good,C,PASS
+233,Lan233,Chemistry,62,Average,D,PASS
+234,Minh234,Chemistry,44,Needs Improvement,F,FAIL
+235,Chi235,Physics,81,Very Good,B,PASS
+236,Nam236,English,59,Below Average,F,FAIL
+237,Binh237,English,51,Below Average,F,FAIL
+238,An238,Math,80,Very Good,B,PASS
+239,An239,English,68,Average,D,PASS
+240,Hoa240,CS,50,Below Average,F,FAIL
+241,Hoa241,CS,69,Average,D,PASS
+242,Chi242,Chemistry,56,Below Average,F,FAIL
+243,Chi243,Math,51,Below Average,F,FAIL
+244,Khanh244,Physics,68,Average,D,PASS
+245,Dung245,Math,47,Needs Improvement,F,FAIL
+246,An246,CS,58,Below Average,F,FAIL
+247,Hoa247,CS,65,Average,D,PASS
+248,Khanh248,Chemistry,45,Needs Improvement,F,FAIL
+249,Khanh249,CS,94,Excellent,A,PASS
+250,Khanh250,Chemistry,73,Good,C,PASS
+251,Minh251,Physics,50,Below Average,F,FAIL
+252,Lan252,Math,46,Needs Improvement,F,FAIL
+253,Minh253,English,65,Average,D,PASS
+254,Binh254,CS,86,Very Good,B,PASS
+255,Khanh255,Math,74,Good,C,PASS
+256,Minh256,Chemistry,89,Very Good,B,PASS
+257,Binh257,CS,63,Average,D,PASS
+258,Lan258,Math,42,Needs Improvement,F,FAIL
+259,Dung259,Chemistry,90,Excellent,A,PASS
+260,Binh260,English,95,Excellent,A,PASS
+261,Nam261,CS,85,Very Good,B,PASS
+262,An262,Chemistry,82,Very Good,B,PASS
+263,Khanh263,Physics,82,Very Good,B,PASS
+264,Chi264,Math,95,Excellent,A,PASS
+265,Hoa265,English,49,Needs Improvement,F,FAIL
+266,An266,Chemistry,50,Below Average,F,FAIL
+267,Nam267,Math,78,Good,C,PASS
+268,An268,Math,46,Needs Improvement,F,FAIL
+269,Dung269,Physics,77,Good,C,PASS
+270,An270,Physics,56,Below Average,F,FAIL
+271,Dung271,Chemistry,48,Needs Improvement,F,FAIL
+272,Oanh272,Chemistry,71,Good,C,PASS
+273,Hoa273,Chemistry,90,Excellent,A,PASS
+274,Minh274,Physics,86,Very Good,B,PASS
+275,Lan275,English,77,Good,C,PASS
+276,Lan276,English,47,Needs Improvement,F,FAIL
+277,Minh277,Chemistry,54,Below Average,F,FAIL
+278,Lan278,Chemistry,79,Good,C,PASS
+279,Binh279,Physics,82,Very Good,B,PASS
+280,Binh280,Chemistry,45,Needs Improvement,F,FAIL
+281,Khanh281,Math,52,Below Average,F,FAIL
+282,Oanh282,CS,45,Needs Improvement,F,FAIL
+283,Binh283,Chemistry,72,Good,C,PASS
+284,Binh284,Physics,70,Good,C,PASS
+285,Minh285,English,75,Good,C,PASS
+286,Hoa286,Physics,60,Average,D,PASS
+287,Hoa287,Chemistry,68,Average,D,PASS
+288,Khanh288,Chemistry,62,Average,D,PASS
+289,Minh289,Math,65,Average,D,PASS
+290,Oanh290,Math,74,Good,C,PASS
+291,Dung291,Physics,71,Good,C,PASS
+292,Dung292,Chemistry,70,Good,C,PASS
+293,Oanh293,CS,95,Excellent,A,PASS
+294,Chi294,Physics,80,Very Good,B,PASS
+295,Hoa295,Physics,90,Excellent,A,PASS
+296,Chi296,Physics,51,Below Average,F,FAIL
+297,An297,Math,56,Below Average,F,FAIL
+298,Dung298,Chemistry,82,Very Good,B,PASS
+299,Binh299,CS,100,Excellent,A,PASS
+300,Khanh300,Physics,75,Good,C,PASS
+301,Chi301,Physics,45,Needs Improvement,F,FAIL
+302,Khanh302,Math,97,Excellent,A,PASS
+303,Oanh303,Physics,55,Below Average,F,FAIL
+304,Binh304,Chemistry,88,Very Good,B,PASS
+305,Khanh305,Chemistry,90,Excellent,A,PASS
+306,Minh306,CS,81,Very Good,B,PASS
+307,Lan307,English,42,Needs Improvement,F,FAIL
+308,Oanh308,CS,82,Very Good,B,PASS
+309,An309,English,84,Very Good,B,PASS
+310,Nam310,Physics,47,Needs Improvement,F,FAIL
+311,Khanh311,Math,49,Needs Improvement,F,FAIL
+312,Minh312,Chemistry,49,Needs Improvement,F,FAIL
+313,Chi313,Physics,78,Good,C,PASS
+314,Dung314,CS,96,Excellent,A,PASS
+315,Oanh315,CS,75,Good,C,PASS
+316,Minh316,Chemistry,80,Very Good,B,PASS
+317,Nam317,Math,88,Very Good,B,PASS
+318,Lan318,Math,92,Excellent,A,PASS
+319,Hoa319,Chemistry,67,Average,D,PASS
+320,Nam320,Math,49,Needs Improvement,F,FAIL
+321,Dung321,English,89,Very Good,B,PASS
+322,Lan322,Physics,40,Needs Improvement,F,FAIL
+323,Chi323,Chemistry,63,Average,D,PASS
+324,Binh324,Physics,93,Excellent,A,PASS
+325,Chi325,CS,57,Below Average,F,FAIL
+326,Khanh326,Math,41,Needs Improvement,F,FAIL
+327,Hoa327,Chemistry,50,Below Average,F,FAIL
+328,Lan328,Physics,63,Average,D,PASS
+329,Lan329,English,92,Excellent,A,PASS
+330,Oanh330,Math,86,Very Good,B,PASS
+331,Dung331,Math,46,Needs Improvement,F,FAIL
+332,Binh332,Math,84,Very Good,B,PASS
+333,Chi333,CS,82,Very Good,B,PASS
+334,Minh334,CS,95,Excellent,A,PASS
+335,Khanh335,Chemistry,52,Below Average,F,FAIL
+336,An336,English,85,Very Good,B,PASS
+337,Minh337,Math,57,Below Average,F,FAIL
+338,Lan338,Math,92,Excellent,A,PASS
+339,Lan339,Math,63,Average,D,PASS
+340,Dung340,English,89,Very Good,B,PASS
+341,Binh341,Physics,76,Good,C,PASS
+342,Chi342,Math,87,Very Good,B,PASS
+343,Lan343,Physics,100,Excellent,A,PASS
+344,Binh344,Physics,92,Excellent,A,PASS
+345,Binh345,CS,67,Average,D,PASS
+346,Oanh346,Math,72,Good,C,PASS
+347,Chi347,CS,85,Very Good,B,PASS
+348,An348,Chemistry,59,Below Average,F,FAIL
+349,Lan349,CS,41,Needs Improvement,F,FAIL
+350,Binh350,English,45,Needs Improvement,F,FAIL
+351,Oanh351,CS,51,Below Average,F,FAIL
+352,Hoa352,English,73,Good,C,PASS
+353,Oanh353,Math,72,Good,C,PASS
+354,Minh354,Physics,73,Good,C,PASS
+355,Oanh355,Chemistry,68,Average,D,PASS
+356,Khanh356,English,76,Good,C,PASS
+357,Binh357,Physics,86,Very Good,B,PASS
+358,Hoa358,CS,73,Good,C,PASS
+359,Dung359,Math,59,Below Average,F,FAIL
+360,Lan360,English,53,Below Average,F,FAIL
+361,Binh361,CS,44,Needs Improvement,F,FAIL
+362,Khanh362,English,93,Excellent,A,PASS
+363,Khanh363,Chemistry,86,Very Good,B,PASS
+364,An364,CS,79,Good,C,PASS
+365,An365,English,99,Excellent,A,PASS
+366,Khanh366,Math,70,Good,C,PASS
+367,Nam367,Chemistry,48,Needs Improvement,F,FAIL
+368,Binh368,Physics,99,Excellent,A,PASS
+369,Binh369,Chemistry,92,Excellent,A,PASS
+370,Khanh370,English,74,Good,C,PASS
+371,An371,CS,99,Excellent,A,PASS
+372,An372,English,100,Excellent,A,PASS
+373,Nam373,English,95,Excellent,A,PASS
+374,Minh374,CS,44,Needs Improvement,F,FAIL
+375,Hoa375,English,65,Average,D,PASS
+376,Lan376,English,96,Excellent,A,PASS
+377,Minh377,CS,94,Excellent,A,PASS
+378,Oanh378,Physics,44,Needs Improvement,F,FAIL
+379,Hoa379,Math,69,Average,D,PASS
+380,Binh380,Chemistry,49,Needs Improvement,F,FAIL
+381,Khanh381,Chemistry,89,Very Good,B,PASS
+382,Oanh382,Chemistry,42,Needs Improvement,F,FAIL
+383,Binh383,Physics,87,Very Good,B,PASS
+384,Lan384,Math,99,Excellent,A,PASS
+385,Nam385,Chemistry,52,Below Average,F,FAIL
+386,Dung386,Physics,44,Needs Improvement,F,FAIL
+387,An387,Math,92,Excellent,A,PASS
+388,Nam388,Chemistry,75,Good,C,PASS
+389,Lan389,CS,66,Average,D,PASS
+390,Binh390,Physics,64,Average,D,PASS
+391,Lan391,Chemistry,92,Excellent,A,PASS
+392,Binh392,Chemistry,92,Excellent,A,PASS
+393,Lan393,CS,81,Very Good,B,PASS
+394,Lan394,CS,98,Excellent,A,PASS
+395,Dung395,Math,46,Needs Improvement,F,FAIL
+396,Oanh396,Physics,87,Very Good,B,PASS
+397,Chi397,Physics,70,Good,C,PASS
+398,Nam398,Chemistry,45,Needs Improvement,F,FAIL
+399,Minh399,Math,70,Good,C,PASS
+400,Lan400,Physics,92,Excellent,A,PASS
+401,Chi401,Physics,89,Very Good,B,PASS
+402,Oanh402,CS,99,Excellent,A,PASS
+403,An403,English,72,Good,C,PASS
+404,Lan404,Physics,91,Excellent,A,PASS
+405,Chi405,Chemistry,60,Average,D,PASS
+406,Binh406,Math,63,Average,D,PASS
+407,Binh407,Chemistry,78,Good,C,PASS
+408,Binh408,CS,65,Average,D,PASS
+409,Oanh409,CS,45,Needs Improvement,F,FAIL
+410,Dung410,Math,99,Excellent,A,PASS
+411,Oanh411,English,95,Excellent,A,PASS
+412,Lan412,English,63,Average,D,PASS
+413,Binh413,English,82,Very Good,B,PASS
+414,An414,Chemistry,83,Very Good,B,PASS
+415,Binh415,English,63,Average,D,PASS
+416,Nam416,Chemistry,93,Excellent,A,PASS
+417,Nam417,Physics,58,Below Average,F,FAIL
+418,Chi418,English,77,Good,C,PASS
+419,Minh419,Physics,55,Below Average,F,FAIL
+420,Lan420,Math,62,Average,D,PASS
+421,Lan421,Physics,61,Average,D,PASS
+422,Minh422,CS,84,Very Good,B,PASS
+423,Nam423,Physics,47,Needs Improvement,F,FAIL
+424,Khanh424,Math,62,Average,D,PASS
+425,Lan425,CS,47,Needs Improvement,F,FAIL
+426,Chi426,Physics,42,Needs Improvement,F,FAIL
+427,An427,English,71,Good,C,PASS
+428,Chi428,Chemistry,77,Good,C,PASS
+429,Minh429,Physics,76,Good,C,PASS
+430,Lan430,Chemistry,84,Very Good,B,PASS
+431,Dung431,Math,42,Needs Improvement,F,FAIL
+432,Nam432,Physics,78,Good,C,PASS
+433,Chi433,Chemistry,88,Very Good,B,PASS
+434,Khanh434,Chemistry,94,Excellent,A,PASS
+435,Dung435,English,51,Below Average,F,FAIL
+436,Hoa436,Chemistry,60,Average,D,PASS
+437,Nam437,Chemistry,94,Excellent,A,PASS
+438,Minh438,Physics,78,Good,C,PASS
+439,Oanh439,CS,86,Very Good,B,PASS
+440,An440,Physics,51,Below Average,F,FAIL
+441,Dung441,English,79,Good,C,PASS
+442,Nam442,Chemistry,42,Needs Improvement,F,FAIL
+443,Nam443,Chemistry,83,Very Good,B,PASS
+444,Chi444,Physics,90,Excellent,A,PASS
+445,Nam445,CS,49,Needs Improvement,F,FAIL
+446,Oanh446,Physics,99,Excellent,A,PASS
+447,Dung447,CS,86,Very Good,B,PASS
+448,Hoa448,English,42,Needs Improvement,F,FAIL
+449,Dung449,Physics,43,Needs Improvement,F,FAIL
+450,Oanh450,Math,85,Very Good,B,PASS
+451,Hoa451,English,76,Good,C,PASS
+452,Hoa452,CS,59,Below Average,F,FAIL
+453,Hoa453,CS,92,Excellent,A,PASS
+454,Minh454,English,60,Average,D,PASS
+455,Hoa455,Math,69,Average,D,PASS
+456,An456,Physics,49,Needs Improvement,F,FAIL
+457,An457,English,88,Very Good,B,PASS
+458,Binh458,Physics,97,Excellent,A,PASS
+459,Lan459,Math,92,Excellent,A,PASS
+460,Minh460,English,92,Excellent,A,PASS
+461,Oanh461,Math,93,Excellent,A,PASS
+462,Khanh462,English,70,Good,C,PASS
+463,Binh463,CS,94,Excellent,A,PASS
+464,Nam464,CS,61,Average,D,PASS
+465,Khanh465,Math,57,Below Average,F,FAIL
+466,Binh466,Physics,56,Below Average,F,FAIL
+467,Chi467,Physics,45,Needs Improvement,F,FAIL
+468,Hoa468,English,73,Good,C,PASS
+469,Hoa469,English,65,Average,D,PASS
+470,An470,CS,66,Average,D,PASS
+471,Oanh471,Math,56,Below Average,F,FAIL
+472,Oanh472,English,88,Very Good,B,PASS
+473,Chi473,Chemistry,80,Very Good,B,PASS
+474,Binh474,Chemistry,95,Excellent,A,PASS
+475,Lan475,Physics,73,Good,C,PASS
+476,Minh476,Chemistry,55,Below Average,F,FAIL
+477,Binh477,Physics,86,Very Good,B,PASS
+478,Lan478,Math,92,Excellent,A,PASS
+479,Khanh479,Math,95,Excellent,A,PASS
+480,Oanh480,Math,69,Average,D,PASS
+481,An481,Math,47,Needs Improvement,F,FAIL
+482,Binh482,Chemistry,93,Excellent,A,PASS
+483,Binh483,Physics,50,Below Average,F,FAIL
+484,Oanh484,English,74,Good,C,PASS
+485,Hoa485,English,88,Very Good,B,PASS
+486,Nam486,English,47,Needs Improvement,F,FAIL
+487,Nam487,CS,44,Needs Improvement,F,FAIL
+488,Chi488,Chemistry,40,Needs Improvement,F,FAIL
+489,Hoa489,English,40,Needs Improvement,F,FAIL
+490,Chi490,English,81,Very Good,B,PASS
+491,Lan491,Chemistry,86,Very Good,B,PASS
+492,Dung492,English,93,Excellent,A,PASS
+493,An493,Physics,81,Very Good,B,PASS
+494,Oanh494,CS,40,Needs Improvement,F,FAIL
+495,Minh495,CS,85,Very Good,B,PASS
+496,Khanh496,English,43,Needs Improvement,F,FAIL
+497,Dung497,English,60,Average,D,PASS
+498,Binh498,Physics,90,Excellent,A,PASS
+499,Dung499,Physics,79,Good,C,PASS
+500,Binh500,Chemistry,43,Needs Improvement,F,FAIL
+501,Nam501,Math,95,Excellent,A,PASS
+502,Chi502,Physics,43,Needs Improvement,F,FAIL
+503,Dung503,English,84,Very Good,B,PASS
+504,An504,English,84,Very Good,B,PASS
+505,Hoa505,English,83,Very Good,B,PASS
+506,Lan506,CS,85,Very Good,B,PASS
+507,Binh507,Math,67,Average,D,PASS
+508,Lan508,Physics,93,Excellent,A,PASS
+509,Hoa509,Chemistry,42,Needs Improvement,F,FAIL
+510,Nam510,Physics,77,Good,C,PASS
+511,Minh511,CS,66,Average,D,PASS
+512,Oanh512,Physics,74,Good,C,PASS
+513,Minh513,CS,55,Below Average,F,FAIL
+514,Lan514,Physics,43,Needs Improvement,F,FAIL
+515,Hoa515,Physics,49,Needs Improvement,F,FAIL
+516,Nam516,Physics,73,Good,C,PASS
+517,Hoa517,CS,40,Needs Improvement,F,FAIL
+518,Minh518,CS,91,Excellent,A,PASS
+519,Minh519,Chemistry,43,Needs Improvement,F,FAIL
+520,Hoa520,Physics,95,Excellent,A,PASS
+521,Oanh521,CS,66,Average,D,PASS
+522,Binh522,English,71,Good,C,PASS
+523,Oanh523,Physics,53,Below Average,F,FAIL
+524,Nam524,CS,59,Below Average,F,FAIL
+525,Nam525,Math,64,Average,D,PASS
+526,Nam526,Chemistry,53,Below Average,F,FAIL
+527,Lan527,Chemistry,64,Average,D,PASS
+528,Dung528,Chemistry,85,Very Good,B,PASS
+529,Khanh529,English,99,Excellent,A,PASS
+530,Khanh530,Math,58,Below Average,F,FAIL
+531,Khanh531,Physics,96,Excellent,A,PASS
+532,Binh532,Chemistry,98,Excellent,A,PASS
+533,Nam533,English,96,Excellent,A,PASS
+534,Dung534,English,74,Good,C,PASS
+535,Chi535,English,55,Below Average,F,FAIL
+536,Hoa536,Math,51,Below Average,F,FAIL
+537,Hoa537,Physics,49,Needs Improvement,F,FAIL
+538,Oanh538,Math,89,Very Good,B,PASS
+539,Oanh539,English,95,Excellent,A,PASS
+540,Nam540,Math,64,Average,D,PASS
+541,An541,English,63,Average,D,PASS
+542,Khanh542,Math,53,Below Average,F,FAIL
+543,Minh543,Math,75,Good,C,PASS
+544,Dung544,CS,89,Very Good,B,PASS
+545,Oanh545,Physics,54,Below Average,F,FAIL
+546,An546,Chemistry,62,Average,D,PASS
+547,Chi547,Chemistry,47,Needs Improvement,F,FAIL
+548,Oanh548,Math,67,Average,D,PASS
+549,Nam549,Chemistry,60,Average,D,PASS
+550,Binh550,English,54,Below Average,F,FAIL
+551,Binh551,English,100,Excellent,A,PASS
+552,An552,English,45,Needs Improvement,F,FAIL
+553,Dung553,Chemistry,79,Good,C,PASS
+554,An554,Physics,73,Good,C,PASS
+555,Oanh555,CS,77,Good,C,PASS
+556,Khanh556,CS,74,Good,C,PASS
+557,Hoa557,English,62,Average,D,PASS
+558,Hoa558,Math,87,Very Good,B,PASS
+559,Binh559,CS,54,Below Average,F,FAIL
+560,Oanh560,English,53,Below Average,F,FAIL
+561,Minh561,Math,76,Good,C,PASS
+562,An562,Math,91,Excellent,A,PASS
+563,Lan563,Physics,98,Excellent,A,PASS
+564,Khanh564,CS,59,Below Average,F,FAIL
+565,Chi565,English,63,Average,D,PASS
+566,Binh566,Chemistry,50,Below Average,F,FAIL
+567,Dung567,CS,89,Very Good,B,PASS
+568,Minh568,Physics,77,Good,C,PASS
+569,An569,Chemistry,63,Average,D,PASS
+570,Oanh570,English,61,Average,D,PASS
+571,Hoa571,Chemistry,66,Average,D,PASS
+572,Chi572,CS,82,Very Good,B,PASS
+573,Minh573,English,73,Good,C,PASS
+574,An574,CS,93,Excellent,A,PASS
+575,Minh575,Math,80,Very Good,B,PASS
+576,Binh576,English,76,Good,C,PASS
+577,Khanh577,Chemistry,47,Needs Improvement,F,FAIL
+578,Khanh578,English,73,Good,C,PASS
+579,Nam579,CS,40,Needs Improvement,F,FAIL
+580,Hoa580,Math,57,Below Average,F,FAIL
+581,Khanh581,CS,76,Good,C,PASS
+582,Hoa582,Physics,73,Good,C,PASS
+583,Binh583,CS,62,Average,D,PASS
+584,Nam584,Physics,93,Excellent,A,PASS
+585,An585,Physics,98,Excellent,A,PASS
+586,Khanh586,CS,77,Good,C,PASS
+587,Lan587,CS,71,Good,C,PASS
+588,Binh588,Chemistry,96,Excellent,A,PASS
+589,Minh589,Chemistry,40,Needs Improvement,F,FAIL
+590,An590,Physics,41,Needs Improvement,F,FAIL
+591,Dung591,CS,77,Good,C,PASS
+592,Lan592,English,48,Needs Improvement,F,FAIL
+593,Oanh593,CS,48,Needs Improvement,F,FAIL
+594,Binh594,CS,49,Needs Improvement,F,FAIL
+595,Dung595,Physics,40,Needs Improvement,F,FAIL
+596,An596,English,97,Excellent,A,PASS
+597,Binh597,Math,63,Average,D,PASS
+598,Khanh598,Math,64,Average,D,PASS
+599,Nam599,Physics,74,Good,C,PASS
+600,Lan600,Math,67,Average,D,PASS
+601,Hoa601,CS,90,Excellent,A,PASS
+602,Chi602,CS,46,Needs Improvement,F,FAIL
+603,Nam603,Chemistry,89,Very Good,B,PASS
+604,Chi604,Math,58,Below Average,F,FAIL
+605,Khanh605,Math,97,Excellent,A,PASS
+606,Minh606,English,83,Very Good,B,PASS
+607,Chi607,English,83,Very Good,B,PASS
+608,Chi608,CS,92,Excellent,A,PASS
+609,Oanh609,Math,52,Below Average,F,FAIL
+610,Chi610,Physics,56,Below Average,F,FAIL
+611,Minh611,Physics,86,Very Good,B,PASS
+612,Binh612,Chemistry,51,Below Average,F,FAIL
+613,Minh613,Math,81,Very Good,B,PASS
+614,Binh614,English,69,Average,D,PASS
+615,Oanh615,Physics,54,Below Average,F,FAIL
+616,Binh616,Chemistry,43,Needs Improvement,F,FAIL
+617,Khanh617,Math,40,Needs Improvement,F,FAIL
+618,Chi618,Physics,50,Below Average,F,FAIL
+619,Dung619,CS,48,Needs Improvement,F,FAIL
+620,Binh620,Chemistry,82,Very Good,B,PASS
+621,Binh621,Math,46,Needs Improvement,F,FAIL
+622,Binh622,Math,74,Good,C,PASS
+623,An623,Physics,96,Excellent,A,PASS
+624,Minh624,Chemistry,69,Average,D,PASS
+625,Dung625,Chemistry,46,Needs Improvement,F,FAIL
+626,Binh626,English,47,Needs Improvement,F,FAIL
+627,Oanh627,Physics,79,Good,C,PASS
+628,Hoa628,Physics,40,Needs Improvement,F,FAIL
+629,Chi629,Physics,86,Very Good,B,PASS
+630,Binh630,CS,92,Excellent,A,PASS
+631,Dung631,Math,40,Needs Improvement,F,FAIL
+632,Khanh632,CS,54,Below Average,F,FAIL
+633,Lan633,Chemistry,72,Good,C,PASS
+634,Binh634,Math,44,Needs Improvement,F,FAIL
+635,Minh635,CS,49,Needs Improvement,F,FAIL
+636,Chi636,Chemistry,81,Very Good,B,PASS
+637,Chi637,CS,40,Needs Improvement,F,FAIL
+638,Nam638,Chemistry,95,Excellent,A,PASS
+639,Nam639,Math,64,Average,D,PASS
+640,Khanh640,Chemistry,64,Average,D,PASS
+641,Lan641,Physics,72,Good,C,PASS
+642,Khanh642,Math,64,Average,D,PASS
+643,Oanh643,Chemistry,60,Average,D,PASS
+644,Hoa644,Math,95,Excellent,A,PASS
+645,Oanh645,Physics,61,Average,D,PASS
+646,Lan646,English,96,Excellent,A,PASS
+647,Binh647,Physics,49,Needs Improvement,F,FAIL
+648,Oanh648,Math,99,Excellent,A,PASS
+649,An649,English,87,Very Good,B,PASS
+650,Minh650,CS,84,Very Good,B,PASS
+651,Hoa651,Chemistry,47,Needs Improvement,F,FAIL
+652,Khanh652,English,68,Average,D,PASS
+653,Lan653,Math,75,Good,C,PASS
+654,Binh654,English,58,Below Average,F,FAIL
+655,Hoa655,English,95,Excellent,A,PASS
+656,Lan656,Chemistry,92,Excellent,A,PASS
+657,Hoa657,Physics,76,Good,C,PASS
+658,Chi658,Chemistry,40,Needs Improvement,F,FAIL
+659,An659,Physics,57,Below Average,F,FAIL
+660,Binh660,Chemistry,75,Good,C,PASS
+661,An661,Math,64,Average,D,PASS
+662,Binh662,Math,41,Needs Improvement,F,FAIL
+663,Oanh663,CS,58,Below Average,F,FAIL
+664,Oanh664,Physics,70,Good,C,PASS
+665,Nam665,Math,94,Excellent,A,PASS
+666,Khanh666,English,68,Average,D,PASS
+667,Hoa667,Math,77,Good,C,PASS
+668,Dung668,Math,58,Below Average,F,FAIL
+669,Lan669,English,63,Average,D,PASS
+670,Binh670,Chemistry,40,Needs Improvement,F,FAIL
+671,Lan671,Chemistry,92,Excellent,A,PASS
+672,Binh672,English,89,Very Good,B,PASS
+673,Khanh673,Chemistry,95,Excellent,A,PASS
+674,Dung674,Chemistry,60,Average,D,PASS
+675,Chi675,Physics,100,Excellent,A,PASS
+676,Binh676,Math,53,Below Average,F,FAIL
+677,An677,English,74,Good,C,PASS
+678,Minh678,English,80,Very Good,B,PASS
+679,Nam679,CS,93,Excellent,A,PASS
+680,Lan680,Chemistry,94,Excellent,A,PASS
+681,Chi681,Physics,40,Needs Improvement,F,FAIL
+682,Nam682,English,60,Average,D,PASS
+683,Oanh683,Chemistry,86,Very Good,B,PASS
+684,Hoa684,CS,92,Excellent,A,PASS
+685,Nam685,CS,66,Average,D,PASS
+686,Chi686,Physics,40,Needs Improvement,F,FAIL
+687,Lan687,English,91,Excellent,A,PASS
+688,Nam688,Math,86,Very Good,B,PASS
+689,Khanh689,CS,46,Needs Improvement,F,FAIL
+690,Oanh690,English,44,Needs Improvement,F,FAIL
+691,An691,English,77,Good,C,PASS
+692,Binh692,CS,87,Very Good,B,PASS
+693,Khanh693,CS,74,Good,C,PASS
+694,Binh694,English,93,Excellent,A,PASS
+695,An695,Chemistry,85,Very Good,B,PASS
+696,Binh696,CS,44,Needs Improvement,F,FAIL
+697,Chi697,Physics,85,Very Good,B,PASS
+698,Minh698,Physics,48,Needs Improvement,F,FAIL
+699,Khanh699,CS,48,Needs Improvement,F,FAIL
+700,Binh700,English,97,Excellent,A,PASS
+701,Nam701,English,90,Excellent,A,PASS
+702,Khanh702,CS,68,Average,D,PASS
+703,Nam703,Math,57,Below Average,F,FAIL
+704,Binh704,CS,79,Good,C,PASS
+705,Chi705,Physics,66,Average,D,PASS
+706,Binh706,Chemistry,91,Excellent,A,PASS
+707,Minh707,Math,80,Very Good,B,PASS
+708,Binh708,Chemistry,95,Excellent,A,PASS
+709,Hoa709,Chemistry,52,Below Average,F,FAIL
+710,Minh710,CS,90,Excellent,A,PASS
+711,An711,Math,75,Good,C,PASS
+712,Nam712,Physics,49,Needs Improvement,F,FAIL
+713,Nam713,English,68,Average,D,PASS
+714,Hoa714,Math,94,Excellent,A,PASS
+715,Binh715,Chemistry,97,Excellent,A,PASS
+716,Minh716,Math,88,Very Good,B,PASS
+717,Lan717,English,90,Excellent,A,PASS
+718,An718,CS,71,Good,C,PASS
+719,Lan719,Chemistry,94,Excellent,A,PASS
+720,Lan720,CS,52,Below Average,F,FAIL
+721,Binh721,Chemistry,51,Below Average,F,FAIL
+722,Minh722,Chemistry,51,Below Average,F,FAIL
+723,Dung723,Physics,79,Good,C,PASS
+724,Dung724,Physics,79,Good,C,PASS
+725,Nam725,Chemistry,76,Good,C,PASS
+726,Minh726,English,96,Excellent,A,PASS
+727,Dung727,Physics,80,Very Good,B,PASS
+728,Nam728,Physics,75,Good,C,PASS
+729,An729,Physics,91,Excellent,A,PASS
+730,Dung730,Chemistry,65,Average,D,PASS
+731,Binh731,CS,62,Average,D,PASS
+732,Minh732,Math,100,Excellent,A,PASS
+733,Lan733,English,82,Very Good,B,PASS
+734,Dung734,Chemistry,81,Very Good,B,PASS
+735,Binh735,English,84,Very Good,B,PASS
+736,Dung736,Chemistry,89,Very Good,B,PASS
+737,Hoa737,Physics,72,Good,C,PASS
+738,An738,CS,69,Average,D,PASS
+739,Chi739,English,97,Excellent,A,PASS
+740,Chi740,Chemistry,72,Good,C,PASS
+741,Oanh741,English,96,Excellent,A,PASS
+742,Chi742,English,57,Below Average,F,FAIL
+743,Khanh743,Physics,90,Excellent,A,PASS
+744,Lan744,Chemistry,54,Below Average,F,FAIL
+745,Oanh745,Chemistry,88,Very Good,B,PASS
+746,Hoa746,Physics,86,Very Good,B,PASS
+747,An747,Math,49,Needs Improvement,F,FAIL
+748,Khanh748,Physics,99,Excellent,A,PASS
+749,Hoa749,Chemistry,83,Very Good,B,PASS
+750,Lan750,English,83,Very Good,B,PASS
+751,Lan751,English,53,Below Average,F,FAIL
+752,Chi752,English,68,Average,D,PASS
+753,Lan753,English,86,Very Good,B,PASS
+754,Binh754,CS,57,Below Average,F,FAIL
+755,An755,Physics,52,Below Average,F,FAIL
+756,Minh756,Physics,98,Excellent,A,PASS
+757,Minh757,Physics,67,Average,D,PASS
+758,Dung758,English,41,Needs Improvement,F,FAIL
+759,Lan759,CS,96,Excellent,A,PASS
+760,Nam760,CS,45,Needs Improvement,F,FAIL
+761,Oanh761,Math,70,Good,C,PASS
+762,Minh762,Chemistry,52,Below Average,F,FAIL
+763,Minh763,Physics,84,Very Good,B,PASS
+764,Minh764,Chemistry,66,Average,D,PASS
+765,Dung765,Physics,49,Needs Improvement,F,FAIL
+766,Khanh766,Chemistry,67,Average,D,PASS
+767,Dung767,Chemistry,55,Below Average,F,FAIL
+768,Chi768,Physics,57,Below Average,F,FAIL
+769,Binh769,Physics,69,Average,D,PASS
+770,Chi770,English,76,Good,C,PASS
+771,Chi771,Physics,47,Needs Improvement,F,FAIL
+772,Khanh772,English,60,Average,D,PASS
+773,Minh773,Physics,54,Below Average,F,FAIL
+774,Binh774,Physics,51,Below Average,F,FAIL
+775,Binh775,CS,70,Good,C,PASS
+776,Hoa776,Physics,79,Good,C,PASS
+777,Chi777,Physics,73,Good,C,PASS
+778,Lan778,CS,87,Very Good,B,PASS
+779,Lan779,Chemistry,61,Average,D,PASS
+780,Khanh780,Physics,44,Needs Improvement,F,FAIL
+781,Chi781,CS,43,Needs Improvement,F,FAIL
+782,Hoa782,Physics,76,Good,C,PASS
+783,Lan783,English,61,Average,D,PASS
+784,Oanh784,Chemistry,80,Very Good,B,PASS
+785,Dung785,English,71,Good,C,PASS
+786,Chi786,Physics,69,Average,D,PASS
+787,Dung787,Math,69,Average,D,PASS
+788,Hoa788,Chemistry,63,Average,D,PASS
+789,Lan789,Physics,42,Needs Improvement,F,FAIL
+790,Dung790,English,62,Average,D,PASS
+791,Minh791,Math,44,Needs Improvement,F,FAIL
+792,Hoa792,Physics,93,Excellent,A,PASS
+793,Dung793,English,70,Good,C,PASS
+794,Nam794,Physics,97,Excellent,A,PASS
+795,Khanh795,Physics,61,Average,D,PASS
+796,Dung796,CS,52,Below Average,F,FAIL
+797,An797,Chemistry,81,Very Good,B,PASS
+798,Lan798,CS,81,Very Good,B,PASS
+799,Binh799,Chemistry,44,Needs Improvement,F,FAIL
+800,Khanh800,Physics,64,Average,D,PASS
+801,Chi801,Math,42,Needs Improvement,F,FAIL
+802,Minh802,CS,99,Excellent,A,PASS
+803,Hoa803,CS,41,Needs Improvement,F,FAIL
+804,Binh804,Physics,73,Good,C,PASS
+805,Oanh805,CS,98,Excellent,A,PASS
+806,Dung806,Math,50,Below Average,F,FAIL
+807,Khanh807,English,85,Very Good,B,PASS
+808,Chi808,Chemistry,65,Average,D,PASS
+809,Chi809,Math,64,Average,D,PASS
+810,Khanh810,CS,68,Average,D,PASS
+811,Dung811,Math,52,Below Average,F,FAIL
+812,Dung812,Math,49,Needs Improvement,F,FAIL
+813,Binh813,Chemistry,57,Below Average,F,FAIL
+814,Chi814,CS,40,Needs Improvement,F,FAIL
+815,Binh815,Math,49,Needs Improvement,F,FAIL
+816,Nam816,CS,69,Average,D,PASS
+817,Chi817,Chemistry,94,Excellent,A,PASS
+818,Chi818,Math,88,Very Good,B,PASS
+819,Binh819,Chemistry,59,Below Average,F,FAIL
+820,Binh820,Chemistry,43,Needs Improvement,F,FAIL
+821,Nam821,English,90,Excellent,A,PASS
+822,Dung822,English,58,Below Average,F,FAIL
+823,Minh823,English,43,Needs Improvement,F,FAIL
+824,An824,Chemistry,55,Below Average,F,FAIL
+825,Binh825,CS,64,Average,D,PASS
+826,Lan826,English,72,Good,C,PASS
+827,Dung827,English,71,Good,C,PASS
+828,Nam828,Math,47,Needs Improvement,F,FAIL
+829,Oanh829,Chemistry,87,Very Good,B,PASS
+830,Khanh830,Chemistry,79,Good,C,PASS
+831,Chi831,Chemistry,59,Below Average,F,FAIL
+832,Khanh832,English,45,Needs Improvement,F,FAIL
+833,Hoa833,English,60,Average,D,PASS
+834,An834,English,90,Excellent,A,PASS
+835,Dung835,Chemistry,53,Below Average,F,FAIL
+836,Binh836,Physics,75,Good,C,PASS
+837,Binh837,Chemistry,56,Below Average,F,FAIL
+838,Nam838,Chemistry,82,Very Good,B,PASS
+839,Dung839,English,40,Needs Improvement,F,FAIL
+840,Minh840,CS,41,Needs Improvement,F,FAIL
+841,Khanh841,Chemistry,75,Good,C,PASS
+842,Lan842,Chemistry,49,Needs Improvement,F,FAIL
+843,An843,CS,82,Very Good,B,PASS
+844,An844,English,51,Below Average,F,FAIL
+845,Dung845,Physics,44,Needs Improvement,F,FAIL
+846,Nam846,Math,66,Average,D,PASS
+847,Lan847,Chemistry,92,Excellent,A,PASS
+848,Nam848,CS,75,Good,C,PASS
+849,Chi849,English,99,Excellent,A,PASS
+850,Lan850,CS,57,Below Average,F,FAIL
+851,Hoa851,Physics,68,Average,D,PASS
+852,Hoa852,English,89,Very Good,B,PASS
+853,Nam853,English,84,Very Good,B,PASS
+854,Binh854,Math,40,Needs Improvement,F,FAIL
+855,Nam855,Chemistry,91,Excellent,A,PASS
+856,Minh856,Physics,40,Needs Improvement,F,FAIL
+857,Khanh857,Chemistry,75,Good,C,PASS
+858,Lan858,Physics,46,Needs Improvement,F,FAIL
+859,Nam859,CS,73,Good,C,PASS
+860,Dung860,Chemistry,62,Average,D,PASS
+861,Nam861,English,54,Below Average,F,FAIL
+862,An862,Chemistry,69,Average,D,PASS
+863,Khanh863,CS,46,Needs Improvement,F,FAIL
+864,Binh864,CS,65,Average,D,PASS
+865,Lan865,Chemistry,82,Very Good,B,PASS
+866,Minh866,Physics,93,Excellent,A,PASS
+867,Lan867,English,89,Very Good,B,PASS
+868,Binh868,Physics,80,Very Good,B,PASS
+869,An869,Math,48,Needs Improvement,F,FAIL
+870,Hoa870,Physics,65,Average,D,PASS
+871,Oanh871,Chemistry,87,Very Good,B,PASS
+872,Dung872,English,83,Very Good,B,PASS
+873,Oanh873,Chemistry,82,Very Good,B,PASS
+874,Binh874,Math,70,Good,C,PASS
+875,Oanh875,Physics,68,Average,D,PASS
+876,Oanh876,English,52,Below Average,F,FAIL
+877,Chi877,English,80,Very Good,B,PASS
+878,Oanh878,CS,76,Good,C,PASS
+879,Dung879,Chemistry,100,Excellent,A,PASS
+880,Nam880,CS,40,Needs Improvement,F,FAIL
+881,Binh881,Chemistry,89,Very Good,B,PASS
+882,Nam882,Chemistry,54,Below Average,F,FAIL
+883,Minh883,Chemistry,67,Average,D,PASS
+884,Lan884,CS,53,Below Average,F,FAIL
+885,Minh885,Chemistry,62,Average,D,PASS
+886,Hoa886,Math,98,Excellent,A,PASS
+887,Dung887,Physics,48,Needs Improvement,F,FAIL
+888,Chi888,Physics,81,Very Good,B,PASS
+889,Dung889,CS,41,Needs Improvement,F,FAIL
+890,Lan890,Physics,75,Good,C,PASS
+891,Khanh891,English,90,Excellent,A,PASS
+892,Minh892,Chemistry,77,Good,C,PASS
+893,Lan893,English,52,Below Average,F,FAIL
+894,Hoa894,Physics,99,Excellent,A,PASS
+895,Lan895,English,59,Below Average,F,FAIL
+896,An896,Chemistry,52,Below Average,F,FAIL
+897,Dung897,CS,57,Below Average,F,FAIL
+898,Hoa898,English,43,Needs Improvement,F,FAIL
+899,Khanh899,CS,42,Needs Improvement,F,FAIL
+900,Oanh900,English,52,Below Average,F,FAIL
+901,Oanh901,CS,86,Very Good,B,PASS
+902,Nam902,English,66,Average,D,PASS
+903,Dung903,Math,62,Average,D,PASS
+904,Hoa904,English,95,Excellent,A,PASS
+905,Khanh905,English,50,Below Average,F,FAIL
+906,Minh906,Math,69,Average,D,PASS
+907,Hoa907,CS,78,Good,C,PASS
+908,Khanh908,Physics,53,Below Average,F,FAIL
+909,Oanh909,CS,42,Needs Improvement,F,FAIL
+910,Nam910,Chemistry,77,Good,C,PASS
+911,Oanh911,CS,46,Needs Improvement,F,FAIL
+912,Khanh912,Math,69,Average,D,PASS
+913,Lan913,Chemistry,54,Below Average,F,FAIL
+914,An914,Math,43,Needs Improvement,F,FAIL
+915,An915,Math,76,Good,C,PASS
+916,Nam916,CS,62,Average,D,PASS
+917,Nam917,Physics,56,Below Average,F,FAIL
+918,Dung918,English,73,Good,C,PASS
+919,Oanh919,Chemistry,73,Good,C,PASS
+920,Oanh920,Chemistry,84,Very Good,B,PASS
+921,Khanh921,CS,77,Good,C,PASS
+922,Chi922,Physics,92,Excellent,A,PASS
+923,Oanh923,Physics,73,Good,C,PASS
+924,Minh924,Math,67,Average,D,PASS
+925,Minh925,Chemistry,66,Average,D,PASS
+926,Dung926,English,87,Very Good,B,PASS
+927,Dung927,Chemistry,97,Excellent,A,PASS
+928,Hoa928,CS,69,Average,D,PASS
+929,Hoa929,English,64,Average,D,PASS
+930,Binh930,Math,59,Below Average,F,FAIL
+931,Dung931,Math,46,Needs Improvement,F,FAIL
+932,Minh932,Math,100,Excellent,A,PASS
+933,Binh933,Math,49,Needs Improvement,F,FAIL
+934,Nam934,CS,97,Excellent,A,PASS
+935,Dung935,Physics,85,Very Good,B,PASS
+936,Dung936,English,72,Good,C,PASS
+937,An937,Physics,77,Good,C,PASS
+938,Khanh938,English,42,Needs Improvement,F,FAIL
+939,Khanh939,Physics,69,Average,D,PASS
+940,An940,CS,84,Very Good,B,PASS
+941,Lan941,English,55,Below Average,F,FAIL
+942,Nam942,Physics,73,Good,C,PASS
+943,Binh943,Physics,68,Average,D,PASS
+944,An944,Math,69,Average,D,PASS
+945,Binh945,CS,64,Average,D,PASS
+946,Dung946,Math,96,Excellent,A,PASS
+947,Hoa947,Physics,98,Excellent,A,PASS
+948,Oanh948,Math,74,Good,C,PASS
+949,An949,Chemistry,72,Good,C,PASS
+950,Minh950,Chemistry,83,Very Good,B,PASS
+951,Lan951,CS,55,Below Average,F,FAIL
+952,Chi952,Chemistry,89,Very Good,B,PASS
+953,Nam953,English,98,Excellent,A,PASS
+954,Chi954,Physics,60,Average,D,PASS
+955,An955,Math,98,Excellent,A,PASS
+956,Lan956,Chemistry,88,Very Good,B,PASS
+957,Binh957,English,81,Very Good,B,PASS
+958,Hoa958,CS,97,Excellent,A,PASS
+959,Nam959,Chemistry,84,Very Good,B,PASS
+960,Hoa960,Physics,94,Excellent,A,PASS
+961,Hoa961,CS,87,Very Good,B,PASS
+962,Dung962,English,77,Good,C,PASS
+963,Khanh963,Math,50,Below Average,F,FAIL
+964,Oanh964,Math,90,Excellent,A,PASS
+965,Dung965,CS,52,Below Average,F,FAIL
+966,Dung966,Physics,78,Good,C,PASS
+967,Lan967,CS,43,Needs Improvement,F,FAIL
+968,Nam968,Physics,64,Average,D,PASS
+969,Binh969,Physics,47,Needs Improvement,F,FAIL
+970,Hoa970,Physics,62,Average,D,PASS
+971,An971,Math,78,Good,C,PASS
+972,Nam972,Chemistry,55,Below Average,F,FAIL
+973,Chi973,English,43,Needs Improvement,F,FAIL
+974,Lan974,Math,62,Average,D,PASS
+975,Nam975,Chemistry,53,Below Average,F,FAIL
+976,Khanh976,Math,52,Below Average,F,FAIL
+977,Hoa977,Chemistry,58,Below Average,F,FAIL
+978,Hoa978,Chemistry,55,Below Average,F,FAIL
+979,Khanh979,Physics,52,Below Average,F,FAIL
+980,Nam980,CS,67,Average,D,PASS
+981,Minh981,Chemistry,54,Below Average,F,FAIL
+982,Hoa982,Physics,60,Average,D,PASS
+983,Chi983,CS,55,Below Average,F,FAIL
+984,Lan984,Math,46,Needs Improvement,F,FAIL
+985,Hoa985,English,87,Very Good,B,PASS
+986,An986,Physics,82,Very Good,B,PASS
+987,Minh987,English,52,Below Average,F,FAIL
+988,Chi988,Chemistry,64,Average,D,PASS
+989,An989,Math,86,Very Good,B,PASS
+990,Oanh990,English,75,Good,C,PASS
+991,Hoa991,Chemistry,60,Average,D,PASS
+992,Oanh992,Chemistry,49,Needs Improvement,F,FAIL
+993,Dung993,CS,61,Average,D,PASS
+994,Oanh994,CS,90,Excellent,A,PASS
+995,Hoa995,Math,76,Good,C,PASS
+996,Binh996,Chemistry,48,Needs Improvement,F,FAIL
+997,Lan997,Chemistry,92,Excellent,A,PASS
+998,Minh998,CS,59,Below Average,F,FAIL
+999,Chi999,CS,80,Very Good,B,PASS
+1000,Chi1000,Physics,72,Good,C,PASS
